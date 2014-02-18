@@ -17,7 +17,7 @@ Currently these instructions are un-tested but will be updated when time permits
 Make sure your `/etc/samba/smb.conf` matches the configuration at the bottom of this page and once this is done restart the raspberry pi.
 12. Your done! Visit http://osid.local in your web browser to get started!
 
-/etc/samba/smb.conf
+/etc/samba/smb.conf:
 ```
 [global]
 workgroup = WORKGROUP
