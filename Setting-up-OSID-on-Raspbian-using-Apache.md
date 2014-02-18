@@ -16,24 +16,24 @@ Currently these instructions are un-tested but will be updated when time permits
 11. You will also need to install the samba package using `sudo apt-get install samba` (you will save images to be written to the Pi at `\\osid.local\Images` (Windows) or `smb://osid.local/Images` (Mac/Linux)
 Make sure your `/etc/samba/smb.conf` matches the configuration below and once this is done restart the raspberry pi and you should be good to go:
 
-`[global]`
-`workgroup = WORKGROUP`
-`server string = Open Source Image Duplicator`
-`map to guest = Bad User`
-`security = user`
+`[global]
+workgroup = WORKGROUP
+server string = Open Source Image Duplicator
+map to guest = Bad User
+security = user
 
-`log file = /var/log/samba/%m.log`
-`max log size = 50`
+log file = /var/log/samba/%m.log
+max log size = 50
 
-`interfaces = lo eth0`
-`guest account = http`
+interfaces = lo eth0
+guest account = http
 
-`dns proxy = no`
+dns proxy = no
 
-`[Images]`
-`path = /etc/osid/imgroot`
-`public = yes`
-`only guest = yes`
-`writable = yes`
+[Images]
+path = /etc/osid/imgroot
+public = yes
+only guest = yes
+writable = yes`
 
 12. Your done! Visit http://osid.local in your web browser to get started!
