@@ -7,7 +7,7 @@ Currently these instructions are un-tested but will be updated when time permits
    c) change graphic memory to `16Mb` to maximise available memory to the processor.
 3. Run `sudo apt-get update` and `sudo apt-get upgrade —show-upgraded`
 4. Run `sudo apt-get install apache2`
-5. Modify the Apache2 default configuration to point to `/etc/osid/www/public_html` directory (I think you need to edit `/etc/apache2/sites-available/default` and change the `DocumentRoot` setting to match the osid public_html path). Make sure to run `sudo /etc/init.d/apache2 reload` to ensure changes are applied.
+5. Modify the Apache2 default configuration to point to `/etc/osid/www/public_html` directory (You should edit `/etc/apache2/sites-available/default` using nano or vi and change the `DocumentRoot` setting to match the osid public_html path). Make sure to run `sudo /etc/init.d/apache2 reload` to ensure changes are applied.
 6. Next run `sudo apt-get install php5 php-pear` to install PHP.
 7. Restart Apache2 using sudo `/etc/init.d/apache2 restart`
 8. You will also need to install the `dcfldd` package using `sudo apt-get install dcvldd`
