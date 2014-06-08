@@ -1,4 +1,4 @@
-Currently these instructions are un-tested but will be updated when time permits, if you would like to provide feedback or amends to these instructions please contact us through Github:
+If you would like to provide feedback or amends to these instructions please contact us through Github:
 
 1. Write latest Raspbian to a suitably sized memory card.
 2. Run `raspi-config` and set the following options: 
