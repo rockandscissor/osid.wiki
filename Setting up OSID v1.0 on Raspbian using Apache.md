@@ -17,7 +17,7 @@ If you would like to provide feedback or amends to these instructions please con
 11. Add a cron job to the root crontab by typing `crontab -e` and then putting in this rule: `* * * * * /etc/osid/system/write.sh`.
 12. You will also need to install the samba package using `sudo apt-get install samba` (you will save images to be written to the Pi at `\\osid\Images` (Windows) or `smb://osid/Images` (Mac/Linux)
 Make sure your `/etc/samba/smb.conf` matches the configuration at the bottom of this page and once this is done restart the raspberry pi.
-13. Your done! Upload your image file(s) to your samba share and then visit http://osid in your web browser to get started!
+13. You're done! Upload your image file(s) to your samba share and then visit http://osid in your web browser to get started!
 
 /etc/samba/smb.conf:
 ```
