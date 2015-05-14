@@ -9,7 +9,7 @@ Currently these instructions are un-tested but will be updated when time permits
 5. Update the system and install the unzip utility `pacman -Syu unzip`.
 6. Run `unzip master.zip` and then `mv osid-master/* /etc/osid` to move the contents to the osid directory.
 7. Install Nginx `pacman -S nginx` and then run `systemctl enable nginx` to enable it to run on startup.
-8. Install PHP-FPM `pacman -S php-fpm` and then run 'systemctl enable php-fpm` to enable it to run on startup.
+8. Install PHP-FPM `pacman -S php-fpm` and then run `systemctl enable php-fpm` to enable it to run on startup.
 9. Edit `/etc/nginx/nginx.conf` and replace the contents with the configuration information at the bottom of this page.
 10. Edit `/etc/php/php.ini` and add `:/etc/osid/www/public_html/` to the end of the `open_basedir` line.
 11. Run `chown http:http /etc/osid/imgroot -R` and `sudo chown http:http /etc/osid/www -R` to ensure the web server and samba have access to the OSID files.
