@@ -7,7 +7,10 @@ If you would like to provide feedback or amends to these instructions please con
    c) change graphic memory to `16Mb` to maximise available memory to the processor.
 3. Make the directory where you'll upload the source files. `sudo mkdir /etc/osid`.
 4. Copy the files contained in this project to the path `/etc/osid`.
-5. Run `sudo chown www-data:www-data /etc/osid/imgroot -R` and `sudo chown www-data:www-data /etc/osid/www -R` to ensure the web server and samba have access to the OSID files.
+5. Run the following commands to ensure the web server and samba have access to the OSID files.
+   - `sudo chown www-data:www-data /etc/osid/imgroot -R` 
+   - `sudo chown www-data:www-data /etc/osid/www -R` 
+   - `sudo chown www-data:www-data /etc/osid/system/*.info` 
 5. Run `sudo apt-get update` and `sudo apt-get upgrade —show-upgraded`.
 6. Run `sudo apt-get install apache2`.
 7. Modify the Apache2 default configuration to point to `/etc/osid/www/public_html` directory (You should edit `/etc/apache2/sites-available/default` using nano or vi and change the `DocumentRoot` setting to match the osid public_html path). Make sure to run `sudo /etc/init.d/apache2 reload` to ensure changes are applied.
